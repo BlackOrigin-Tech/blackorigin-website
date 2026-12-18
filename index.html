@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <title>BlackOrigin | Technology Built to Last | Chicago, IL</title>
-  <meta name="description" content="BlackOrigin is a Chicago technology company building Campus Music and OriginOS. One product at a time — disciplined execution and long-term vision from day one.">
+  <meta name="description" content="BlackOrigin is a Chicago technology company building Campus Music, SponsorJobs and OriginOS. One product at a time — disciplined execution and long-term vision from day one.">
   <link rel="canonical" href="https://blackorigin.org/">
   <meta property="og:title" content="BlackOrigin | Technology Built to Last | Chicago, IL">
-  <meta property="og:description" content="BlackOrigin is a Chicago technology company building Campus Music and OriginOS. One product at a time — disciplined execution and long-term vision from day one.">
+  <meta property="og:description" content="BlackOrigin is a Chicago technology company building Campus Music, SponsorJobs and OriginOS. One product at a time — disciplined execution and long-term vision from day one.">
   <meta property="og:url" content="https://blackorigin.org/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="BlackOrigin">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BlackOrigin | Technology Built to Last | Chicago, IL">
-  <meta name="twitter:description" content="BlackOrigin is a Chicago technology company building Campus Music and OriginOS. One product at a time — disciplined execution and long-term vision from day one.">
+  <meta name="twitter:description" content="BlackOrigin is a Chicago technology company building Campus Music, SponsorJobs and OriginOS. One product at a time — disciplined execution and long-term vision from day one.">
   <meta name="twitter:site" content="@blackorigininc">
   <meta property="og:image" content="https://blackorigin.org/images/bo-belief-mission.png">
   <meta property="og:image:width" content="1024">
@@ -57,7 +57,7 @@
         "name": "BlackOrigin | Technology Built to Last | Chicago, IL",
         "isPartOf": { "@id": "https://blackorigin.org/#website" },
         "about": { "@id": "https://blackorigin.org/#organization" },
-        "description": "BlackOrigin is a Chicago technology company building Campus Music and OriginOS. One product at a time."
+        "description": "BlackOrigin is a Chicago technology company building Campus Music, SponsorJobs and OriginOS. One product at a time."
       }
     ]
   }
@@ -215,6 +215,11 @@
   color: rgba(0,0,0,0.4);
 }
 .bo-strip-cm:hover .bo-strip-arrow { opacity: 1; transform: translate(0, 0); }
+.bo-strip-sj { transition: transform 0.32s, box-shadow 0.32s; }
+.bo-strip-sj:hover { transform: translateY(-5px); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.07), 0 28px 72px rgba(0,0,0,0.18); }
+.bo-strip-sj .bo-strip-tag { color: rgba(255,255,255,0.45); }
+.bo-strip-sj .bo-strip-arrow { color: rgba(255,255,255,0.5); }
+.bo-strip-sj:hover .bo-strip-arrow { opacity: 1; transform: translate(0, 0); }
 /* Live dot */
 .bo-live-dot {
   display: inline-block;
@@ -465,17 +470,18 @@
               </div>
             </a>
 
-            <!-- OriginOS -->
-            <div class="bo-strip bo-strip-os">
+            <!-- SponsorJobs -->
+            <a href="https://sponsorjobs.ai/" target="_blank" rel="noopener noreferrer" class="bo-strip bo-strip-os bo-strip-sj">
               <div class="bo-strip-top">
                 <span class="bo-strip-num">02</span>
-                <span class="bo-strip-tag">In Development</span>
+                <span class="bo-strip-tag"><span class="bo-live-dot"></span>Live now</span>
               </div>
-              <p class="bo-strip-tagline">Personal AI for how you actually think.</p>
+              <p class="bo-strip-tagline">Jobs at employers with real <span style="white-space:nowrap">H-1B</span> visa records.</p>
               <div class="bo-strip-bottom">
-                <p class="bo-strip-name">OriginOS</p>
+                <p class="bo-strip-name">SponsorJobs</p>
+                <span class="bo-strip-arrow">↗</span>
               </div>
-            </div>
+            </a>
 
           </div>
         </div>
@@ -591,6 +597,10 @@
           <div class="footer-link-list">
             <a href="https://www.campusmusic.app/" target="_blank" data-wf--link--color="gray-500" class="link-block w-variant-744d98e2-7239-e266-b729-205de957f734 w-inline-block">
               <div class="text-style-paragraph">Campus Music ↗</div>
+              <div class="line-underlined w-variant-744d98e2-7239-e266-b729-205de957f734"></div>
+            </a>
+            <a href="https://sponsorjobs.ai/" target="_blank" rel="noopener noreferrer" data-wf--link--color="gray-500" class="link-block w-variant-744d98e2-7239-e266-b729-205de957f734 w-inline-block">
+              <div class="text-style-paragraph">SponsorJobs ↗</div>
               <div class="line-underlined w-variant-744d98e2-7239-e266-b729-205de957f734"></div>
             </a>
             <span class="text-style-paragraph text-color-gray-500" style="display:block;padding-top:0.4rem;">OriginOS</span>
